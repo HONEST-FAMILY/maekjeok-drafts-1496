@@ -84,10 +84,16 @@ document.addEventListener('click', (e) => {
 const vpop = $('#vpop');
 const vpopVideo = $('video', vpop);
 const vpopClose = $('.vpop__close', vpop);
+const vpopTitle = $('.vpop__t', vpop);
 let vpopFrom = null;
 function openVideo(a) {
   vpopFrom = a;
-  if (!vpopVideo.src) vpopVideo.src = a.href;
+  const src = a.getAttribute('href');
+  if (vpopVideo.getAttribute('src') !== src) {
+    vpopVideo.src = src;
+    if (a.dataset.poster) vpopVideo.poster = a.dataset.poster;
+  }
+  vpopTitle.textContent = a.textContent.trim();
   vpop.hidden = false;
   document.documentElement.style.overflow = 'hidden';
   vpopVideo.currentTime = 0;

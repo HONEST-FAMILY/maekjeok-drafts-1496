@@ -128,7 +128,9 @@
 .pd-fire__note .pd-fire__patent { margin-top: 16px; font-weight: 800; color: var(--brown); }
 
 .pd-film__video { margin-top: clamp(36px, 4vw, 56px); }
-.pd-film__video video { display: block; width: 100%; height: auto; aspect-ratio: 1080 / 608; background: #000; }
+.pd-film__video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+.pd-topfilm { background: #101010; padding: clamp(20px, 3vw, 40px) 0; }
+.pd-topfilm video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
 
 .pd-set__photo { width: min(100%, 720px); margin: clamp(36px, 4vw, 56px) auto 0; }
 .pd-set__main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; margin-top: clamp(40px, 5vw, 64px); padding-top: clamp(32px, 4vw, 48px); border-top: 1px solid rgba(242, 232, 213, 0.14); }

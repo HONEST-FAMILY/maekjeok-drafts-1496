@@ -153,7 +153,7 @@ function init() {
     '.name__text p', '.name__story', '.name__mural figcaption', '.mf__lead',
     '.sets__note', '.master__text > p:not(.hanja-big)', '.master__photo figcaption', '.biz__head p',
     '.jumak__text > p:not(.hanja-big)', '.fr__text > p', '.fr__form h3',
-    '.mf__patent', '.mf__kicker', '.mf__video', '.pkg__tag', '.pkg__sub', '.pkg__sub2', '.pkg__lead', '.pkg__launch', '.fr__lead', '.jumak__note',
+    '.mf__patent', '.mf__kicker', '.mf__video', '.mf__review', '.master__film', '.pkg__tag', '.pkg__sub', '.pkg__sub2', '.pkg__lead', '.pkg__launch', '.fr__lead', '.jumak__note',
   ];
   $$(small.join(',')).forEach((el) => watch(el, 'mo-up', 120));
   if (!$('.mf.mf--film')) $$('.mf__step').forEach((el) => watch(el, 'mo-up', 80));
